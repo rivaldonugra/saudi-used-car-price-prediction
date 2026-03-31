@@ -1,11 +1,11 @@
 # Used Car Price Prediction
-The Used Car Price Prediction project is a machine learning project where a model predicts the selling price of a used car.
-The main goal of this project is to provide car price predictions based on criteria such as car brand, mileage, and year of manufacture — helping users determine a competitive price by building a machine learning model that estimates prices based on vehicle specifications. This model is designed as a price recommendation system that can be integrated into a marketplace platform.
+The Used Car Price Prediction project is a machine learning project where a model predicts the selling price of a used car.  
+The main goal of this project is to provide car price predictions based on criteria such as car brand, mileage, and year of manufacture — helping users determine a competitive price by building a machine learning model that estimates prices based on vehicle specifications.   This model is designed as a price recommendation system that can be integrated into a marketplace platform.
 
 # Project Flow
 ## Dataset
-The dataset used in this project can be accessed via the following link: https://www.kaggle.com/datasets/turkibintalib/saudi-arabia-used-cars-dataset
-The dataset comes from syarah.com, a used car sales website, and consists of used car listings available on the platform.
+The dataset used in this project can be accessed via the following link: https://www.kaggle.com/datasets/turkibintalib/saudi-arabia-used-cars-dataset  
+The dataset comes from syarah.com, a used car sales website, and consists of used car listings available on the platform.  
 The dataset before cleaning contains 8,248 rows with the following attributes:
 
 | **Attribute** | **Data Type** | **Description**                                       |
